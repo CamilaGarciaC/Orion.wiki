@@ -1,1 +1,1 @@
-Is visible from most of the world, five of Orion's stars are first magnitude or brighter, it has 77 visible stars, is visible to the naked eye and is one of the most brilliant.
+La constelacion de orion es visible desde gran parte del mundo, tiene 77 estrellas visibles, es posible verla a simple vista ya que es una de las mas brillantes.
